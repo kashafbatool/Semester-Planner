@@ -15,8 +15,8 @@ export default function Schedule() {
   // Helper to find course for an item
   const getCourse = (courseId: number) => courses?.find(c => c.id === courseId);
 
-  // Time slots for the calendar grid (8am to 8pm)
-  const timeSlots = Array.from({ length: 13 }, (_, i) => i + 8); 
+  // Time slots for the calendar grid (8 AM to 10 PM)
+  const timeSlots = Array.from({ length: 15 }, (_, i) => i + 8); 
 
   return (
     <div className="p-6 max-w-7xl mx-auto h-[calc(100vh-2rem)] flex flex-col">
@@ -46,7 +46,7 @@ export default function Schedule() {
 
         {/* Calendar Grid */}
         <div className="flex-1 overflow-y-auto relative bg-[url('/grid-pattern.svg')]">
-          <div className="grid grid-cols-8 min-h-[800px]">
+          <div className="grid grid-cols-8 min-h-[1200px]">
             {/* Time Column */}
             <div className="border-r bg-muted/10">
               {timeSlots.map((hour) => (
