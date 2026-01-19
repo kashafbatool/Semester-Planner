@@ -93,17 +93,14 @@ export default function Courses() {
         courseId = editingCourse.id;
         await updateMutation.mutateAsync({ id: courseId, ...courseData });
         
-        // Handle schedule updates: Delete old, add new (simplest for Lite build)
+        // Handle schedule updates: Delete old, add new
         const oldItems = allScheduleItems?.filter(item => item.courseId === courseId) || [];
         for (const item of oldItems) {
           await deleteScheduleMutation.mutateAsync(item.id);
         }
-        
-        toast({ title: "Course updated", description: "Your course has been updated successfully." });
       } else {
         const newCourse = await createMutation.mutateAsync(courseData);
         courseId = newCourse.id;
-        toast({ title: "Course created", description: "New course added to your semester." });
       }
 
       // Add new schedule items
@@ -119,6 +116,10 @@ export default function Courses() {
         }
       }
 
+      toast({ 
+        title: editingCourse ? "Course updated" : "Course created", 
+        description: editingCourse ? "Your course has been updated successfully." : "New course added to your semester." 
+      });
       setIsDialogOpen(false);
       setEditingCourse(null);
       form.reset();
@@ -318,7 +319,7 @@ export default function Courses() {
                         name={`schedule.${index}.dayOfWeek`}
                         render={({ field }) => (
                           <FormItem className="flex-1">
-                            <FormLabel className="text-xs">Day</Label>
+                            <FormLabel className="text-xs">Day</FormLabel>
                             <Select onValueChange={field.onChange} defaultValue={field.value.toString()}>
                               <FormControl>
                                 <SelectTrigger>
@@ -404,35 +405,6 @@ export default function Courses() {
           </DialogContent>
         </Dialog>
       </div>
-
-      {isLoading ? (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {[1, 2, 3].map((i) => (
-            <div key={i} className="h-48 rounded-xl bg-muted/50 animate-pulse" />
-          ))}
-        </div>
-      ) : courses?.length === 0 ? (
-        <div className="text-center py-16 border-2 border-dashed border-border rounded-xl bg-card/50">
-          <h3 className="text-lg font-medium">No courses yet</h3>
-          <p className="text-muted-foreground mt-1 mb-4">Add your first course to get started.</p>
-          <Button variant="outline" onClick={() => setIsDialogOpen(true)}>Add Course</Button>
-        </div>
-      ) : (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {courses?.map((course) => (
-            <CourseCard 
-              key={course.id} 
-              course={course} 
-              onEdit={handleEdit} 
-              onDelete={handleDelete} 
-            />
-          ))}
-        </div>
-      )}
-    </div>
-  );
-}
-
 
       {isLoading ? (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
