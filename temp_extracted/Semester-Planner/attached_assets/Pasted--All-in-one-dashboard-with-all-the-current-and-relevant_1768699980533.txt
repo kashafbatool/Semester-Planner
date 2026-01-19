@@ -1,0 +1,33 @@
+🕹️ All-in-one dashboard with all the current and relevant information you need: upcoming exams and assignments, your weekly timetable, daily and weekly to-dos, page directory, current readings tracker, semester grade tracker, widgets, and more
+
+👩‍🏫 Full Classes database and semester planner: add your courses for the current and upcoming semester, see details such as class location, amount of credits, cumulative average grade (automatically pulled from Assignments database), and more
+
+🎒 Each class has a full template page to add your syllabus and files, track your deliverables, see profs and classmates, add your notes, and more – all interconnected with other databases in the template
+
+🏫 Assignments & Deliverables tracker for exams, group projects, essays and more – add priority per deliverable, relevant files, notes, and more, and view in both calendar and board layouts
+
+🧮 Built-in grade calculator in the Assignments & Deliverables database: get automatic grade calculations (both percentage and letter grades) as the semester and year goes on, based on weightings from your course outline
+
+🧑‍💻 Study hub with flashcards template, upcoming exams widget, and a built-in customizable Pomodoro timer widget
+
+📓 Digital notebook to store all your lecture and study notes using the Cornell Note-Taking System – link them to your relevant classes, assignments, and readings!
+
+📘 School readings tracker with progress bars and library views – track your readings from novels to assigned textbook chapters, tag by type (library, digital, etc.), link to notes and deliverables, and more
+
+📔 Tasks and planner to track your to-dos by priority, hours estimated, and tag related deliverables – even get automatic productivity ratings per task based on time spent!
+
+🗓 Weekly timetable to see your class schedule for Monday-Friday a glance
+
+📇 Student CRM to track everyone you meet on your student journey: classmates, friends, professors, TAs, tutors, professionals, and more
+
+🏸 Extracurricular activity tracker for student clubs, sports, volunteer work, and more
+
+💼 Internships and job application tracker with two built-in resume template layouts – track positions by company, compensation, priority, and application status
+
+🎓 For high school students, bonus college and university application tracker (also great for grad school applications)
+
+💸 Simple spending tracker to log your school expenses by category
+
+✍️ Journal with mood tracker to document your student journey
+
+🗃 Filing cabinet for quick notes and brain dumps to sort later
